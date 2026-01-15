@@ -1,0 +1,545 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9059351700829555525
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/MUS_Level1
+  m_EditorClassIdentifier: 
+  Path: event:/MUS_Level1
+  Guid:
+    Data1: 79130108
+    Data2: 1155727995
+    Data3: -42000231
+    Data4: -1888736156
+  Banks:
+  - {fileID: 3184116674425630478}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -639504588320799905}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 94545
+--- !u!114 &-8282042957239909312
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/UI_OK
+  m_EditorClassIdentifier: 
+  Path: event:/UI/UI_OK
+  Guid:
+    Data1: 1121173703
+    Data2: 1192414094
+    Data3: 1439164059
+    Data4: -2075111749
+  Banks:
+  - {fileID: 3184116674425630478}
+  - {fileID: -3539179053002535584}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 499
+--- !u!114 &-8038120427091843207
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: 
+  Path: Assets/Audio/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 639023997615790506
+  FileSizes:
+  - Name: 
+    Value: 2148
+  Exists: 1
+--- !u!114 &-7375303558574823519
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/MUS_WinterForest/MusicForest
+  m_EditorClassIdentifier: 
+  Name: MusicForest
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 2727008107
+    data2: 2205710590
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - Day
+  - Night
+  Exists: 1
+--- !u!114 &-4550700042285735062
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/UI_Questdone
+  m_EditorClassIdentifier: 
+  Path: event:/UI/UI_Questdone
+  Guid:
+    Data1: -1060050458
+    Data2: 1327715568
+    Data3: -408373588
+    Data4: 1120487971
+  Banks:
+  - {fileID: 3184116674425630478}
+  - {fileID: -3539179053002535584}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1000
+--- !u!114 &-3539179053002535584
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/MainMenu.bank
+  m_EditorClassIdentifier: 
+  Path: Assets/Audio/MainMenu.bank
+  Name: MainMenu
+  StudioPath: bank:/MainMenu
+  lastModified: 639023997615690138
+  FileSizes: []
+  Exists: 1
+--- !u!114 &-3428678981289801307
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: 
+  Path: Assets/Audio/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 639023997615730275
+  FileSizes: []
+  Exists: 1
+--- !u!114 &-2691243411166933023
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/UI_Hover
+  m_EditorClassIdentifier: 
+  Path: event:/UI/UI_Hover
+  Guid:
+    Data1: -1802585696
+    Data2: 1097565673
+    Data3: 1851590042
+    Data4: 1099729468
+  Banks:
+  - {fileID: 3184116674425630478}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 500
+--- !u!114 &-2471826338985330946
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/MUS_WinterForest
+  m_EditorClassIdentifier: 
+  Path: event:/MUS_WinterForest
+  Guid:
+    Data1: -1239003339
+    Data2: 1196861561
+    Data3: 778005388
+    Data4: 355271902
+  Banks:
+  - {fileID: 3184116674425630478}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -7375303558574823519}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 166400
+--- !u!114 &-2215963023151690112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/MUS_MarchOfTheInmates
+  m_EditorClassIdentifier: 
+  Path: event:/MUS_MarchOfTheInmates
+  Guid:
+    Data1: -70815247
+    Data2: 1258924591
+    Data3: 540368041
+    Data4: 806658673
+  Banks:
+  - {fileID: 5350679430037636008}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 3329999777725989542}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 84000
+--- !u!114 &-1905155019410996962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CHAR.bank
+  m_EditorClassIdentifier: 
+  Path: Assets/Audio/CHAR.bank
+  Name: CHAR
+  StudioPath: bank:/CHAR
+  lastModified: 639023997614923407
+  FileSizes: []
+  Exists: 1
+--- !u!114 &-639504588320799905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/MUS_Level1/Musik
+  m_EditorClassIdentifier: 
+  Name: Musik
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 4039133324
+    data2: 2748321232
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - Forest
+  - Dungeon
+  Exists: 1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d32cf7c32a3ed8347bac48ef5ed56d82, type: 3}
+  m_Name: FMODStudioCache
+  m_EditorClassIdentifier: 
+  EditorBanks:
+  - {fileID: -8038120427091843207}
+  - {fileID: -1905155019410996962}
+  - {fileID: 3184116674425630478}
+  - {fileID: 5350679430037636008}
+  - {fileID: -3539179053002535584}
+  - {fileID: -3428678981289801307}
+  EditorEvents:
+  - {fileID: 6874296166102430292}
+  - {fileID: -2471826338985330946}
+  - {fileID: 4647153152409486970}
+  - {fileID: 5702711186206067667}
+  - {fileID: -2691243411166933023}
+  - {fileID: -8282042957239909312}
+  - {fileID: -4550700042285735062}
+  - {fileID: -9059351700829555525}
+  - {fileID: -2215963023151690112}
+  EditorParameters: []
+  MasterBanks:
+  - {fileID: -3428678981289801307}
+  StringsBanks:
+  - {fileID: -8038120427091843207}
+  cacheVersion: 131847
+  cacheTime: 639023997615790506
+  SerializableEventsDict:
+  - key: event:/SFX_Footsteps
+    index: 0
+  - key: event:/MUS_WinterForest
+    index: 1
+  - key: event:/UI/UI_Cancel
+    index: 2
+  - key: event:/Atmos_Forest
+    index: 3
+  - key: event:/UI/UI_Hover
+    index: 4
+  - key: event:/UI/UI_OK
+    index: 5
+  - key: event:/UI/UI_Questdone
+    index: 6
+  - key: event:/MUS_Level1
+    index: 7
+  - key: event:/MUS_MarchOfTheInmates
+    index: 8
+--- !u!114 &1707465385376342169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Atmos_Forest/Atmos
+  m_EditorClassIdentifier: 
+  Name: Atmos
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 2854428724
+    data2: 1654654238
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &3184116674425630478
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/LEVEL1.bank
+  m_EditorClassIdentifier: 
+  Path: Assets/Audio/LEVEL1.bank
+  Name: LEVEL1
+  StudioPath: bank:/LEVEL1
+  lastModified: 639023997615364573
+  FileSizes: []
+  Exists: 1
+--- !u!114 &3329999777725989542
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/MUS_MarchOfTheInmates/MusicMarch
+  m_EditorClassIdentifier: 
+  Name: MusicMarch
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 2774809766
+    data2: 2667173230
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &4647153152409486970
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/UI_Cancel
+  m_EditorClassIdentifier: 
+  Path: event:/UI/UI_Cancel
+  Guid:
+    Data1: -120867454
+    Data2: 1278774899
+    Data3: -1142276472
+    Data4: 1967343380
+  Banks:
+  - {fileID: 3184116674425630478}
+  - {fileID: -3539179053002535584}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 500
+--- !u!114 &5350679430037636008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/LEVEL2.bank
+  m_EditorClassIdentifier: 
+  Path: Assets/Audio/LEVEL2.bank
+  Name: LEVEL2
+  StudioPath: bank:/LEVEL2
+  lastModified: 639023997615625019
+  FileSizes: []
+  Exists: 1
+--- !u!114 &5702711186206067667
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Atmos_Forest
+  m_EditorClassIdentifier: 
+  Path: event:/Atmos_Forest
+  Guid:
+    Data1: -1299079549
+    Data2: 1273093142
+    Data3: -1462214209
+    Data4: 931924639
+  Banks:
+  - {fileID: 3184116674425630478}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 1707465385376342169}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 86037
+--- !u!114 &6874296166102430292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX_Footsteps
+  m_EditorClassIdentifier: 
+  Path: event:/SFX_Footsteps
+  Guid:
+    Data1: -733996299
+    Data2: 1316715707
+    Data3: -890084192
+    Data4: -2069680814
+  Banks:
+  - {fileID: -1905155019410996962}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 7689113841102945857}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 531
+--- !u!114 &7689113841102945857
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/SFX_Footsteps/Footsteps
+  m_EditorClassIdentifier: 
+  Name: Footsteps
+  StudioPath: 
+  Min: 0
+  Max: 2
+  Default: 0
+  ID:
+    data1: 422426216
+    data2: 2575558366
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - Wood
+  - Leaves
+  - Terasse
+  Exists: 1
